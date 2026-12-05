@@ -1,0 +1,91 @@
+[
+  {
+    "date": "2026-12-04",
+    "conference": "2026 글로벌경영학회 동계학술대회",
+    "title": "한국의 열연제품 반덤핑 조치 이후 철강 수입의 대체 경로: 공급국 전환과 가공단계 전환을 중심으로",
+    "participants": ["황예은", "정승원", "유예찬", "김예린", "최동현"],
+    "location": "중앙대학교 서울캠퍼스 310관",
+    "note": "시장 전략과 성과 세션",
+    "source_label": "동계학술대회 프로그램북 · v쪽"
+  },
+  {
+    "date": "2026-12-04",
+    "conference": "2026 글로벌경영학회 동계학술대회",
+    "title": "글로벌 공급망 압력에 대한 항만 물동량의 동태적 반응과 회복력: 항로 네트워크 및 항만 특성의 조절효과",
+    "participants": ["멘드사이항", "최동현"],
+    "location": "중앙대학교 서울캠퍼스 310관",
+    "note": "공급망과 물류 혁신 세션",
+    "source_label": "동계학술대회 프로그램북 · vii쪽"
+  },
+  {
+    "date": "2026-12-04",
+    "conference": "2026 글로벌경영학회 동계학술대회",
+    "title": "유럽 컨테이너항만의 환경효율성 결정요인과 측정 민감도 분석: 규모, 전문화, 네트워크 중심성을 중심으로",
+    "participants": ["Phan Thuy Linh", "최동현"],
+    "location": "중앙대학교 서울캠퍼스 310관",
+    "note": "공급망과 물류 혁신 세션",
+    "source_label": "동계학술대회 프로그램북 · vii쪽"
+  },
+  {
+    "date": "2026-12-04",
+    "conference": "2026 글로벌경영학회 동계학술대회",
+    "title": "지정학적 항로 불확실성하의 얼라이언스 재편과 항만의 경쟁적 포지셔닝: 다층 네트워크 관점",
+    "participants": ["허재원", "최동현"],
+    "location": "중앙대학교 서울캠퍼스 310관",
+    "note": "공급망과 물류 혁신 세션",
+    "source_label": "동계학술대회 프로그램북 · vii쪽"
+  },
+  {
+    "date": "2026-11-23",
+    "conference": "2026 Decision Sciences Institute Annual Conference",
+    "title": "A Comparative Analysis of Container Port Throughput and Liner Shipping Connectivity under Global Shipping Alliance Reorganization",
+    "participants": ["Jaewon Heo", "Donghyun Choi"],
+    "location": "San Francisco",
+    "source_label": "DSI program · Session 306",
+    "source_url": "https://decisionsciences.org/wp-content/uploads/2026-DSI-Conference-Program.pdf#page=132"
+  },
+  {
+    "date": "2026-11-23",
+    "conference": "2026 Decision Sciences Institute Annual Conference",
+    "title": "Measuring Critical Supplier Influence in Semiconductor Supply Chains: A Nexus Supplier Index Approach",
+    "participants": ["Ye-Eun Hwang", "Donghyun Choi", "Jinseo Hong"],
+    "location": "San Francisco",
+    "source_label": "DSI program · Session 354",
+    "source_url": "https://decisionsciences.org/wp-content/uploads/2026-DSI-Conference-Program.pdf#page=154"
+  },
+  {
+    "date": "2026-10",
+    "conference": "한국로지스틱스학회 2026 추계학술대회",
+    "title": "Physical Internet 물류 연구의 주요 주제영역과 시기별 비중 변화: LDA 기반 토픽모델링과 TF-IDF 분석",
+    "participants": ["정재휴"],
+    "note": "LAPI 특집호 특별세션 · 우수논문상",
+    "source_label": "연구원 발표 기록",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher"
+  },
+  {
+    "date": "2026-05",
+    "conference": "글로벌경영학회 2026 춘계학술대회",
+    "title": "HS Code 기반 항공·해상운송 경합 품목의 선택속성에 관한 연구: 컨조인트 분석을 중심으로",
+    "participants": ["정재휴"],
+    "note": "우수논문상",
+    "source_label": "연구원 발표 기록",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher"
+  },
+  {
+    "date": "2025-11",
+    "conference": "한국로지스틱스학회 2025 추계학술대회",
+    "title": "중소기업 Physical Internet(PI) 네트워크 참여 의향 결정요인 연구: 서비스 품질, 신뢰, 인식 요인 중심 실증 연구",
+    "participants": ["정재휴"],
+    "note": "우수논문상",
+    "source_label": "연구원 발표 기록",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher"
+  },
+  {
+    "date": "2024-11",
+    "conference": "Decision Sciences Institute Conference",
+    "title": "Foundational Analysis to Recommend Regular Freighter Lanes: A Case Study of a New Regional Airport",
+    "participants": ["Sewook Jung"],
+    "source_label": "연구원 발표 기록",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher"
+  }
+]

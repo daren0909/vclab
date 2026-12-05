@@ -1,0 +1,382 @@
+{
+  "home": {
+    "title": "VCSC Lab",
+    "source_url": "https://sites.google.com/view/scmda/home",
+    "blocks": [
+      {
+        "html": "<h2>Value Creation in </h2><h2>Supply Chain Lab</h2><p>Advancing the frontier of supply chain network analysis, resilience, and ESG integration. </p><img src=\"{{ASSET}}home-0-1.webp\" alt=\"\" loading=\"eager\" decoding=\"async\">",
+        "kind": "section",
+        "heading": "Value Creation in"
+      },
+      {
+        "html": "<p>We provide research-based analytics and consulting for supply chain networks, logistics systems, air cargo, e-commerce logistics, ESG, and supply chain resilience.</p><br><p>Our work combines academic rigor with practical decision support for firms, public agencies, and research institutions.</p>",
+        "kind": "section",
+        "heading": "We provide research-based analytics and consulting for supply chain networks, logistics systems, air cargo, e-commerce logistics, ESG, and supply chain resilience."
+      },
+      {
+        "html": "<h2>About our Lab</h2><br><br><p>The rapid expand of supply chain has dramatically changed complexity of supply chain. Our research identifies key challenges in responding to understanding.</p><p>Supply structure and develops strategies to cope with challenges arise from this complexity.  We examine supply chain structure from social network perspectives as well as use data analysis such as text mining. We are also conducting research to help firms to quantify structure of supply chain. </p><p>Also, since ESG has been a important topic to improve supply chain performance, we study this along with e-commerce industry.  </p><p>The goal is to help companies to identify where and how to roll out new capabilities and allow them to focus on strengthening their supply chain network design in smarter ways.</p><br><br><ul><li><p>Innovation</p></li><li><p>Supply Chain Network Analysis</p></li><li><p>Air Cargo</p></li><li><p>Resilience and ESG</p></li></ul><br><br><br>",
+        "kind": "section",
+        "heading": "About our Lab"
+      }
+    ]
+  },
+  "people": {
+    "title": "People",
+    "source_url": "https://sites.google.com/view/scmda/people",
+    "blocks": [
+      {
+        "html": "<a href=\"{{ROOT}}people/professor/index.html\" aria-label=\"Professor\"><img src=\"{{ASSET}}people-1-1.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></a><a href=\"{{ROOT}}people/researcher/index.html\" aria-label=\"Researcher\"><img src=\"{{ASSET}}people-1-2.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></a><a href=\"{{ROOT}}people/alumni/index.html\" aria-label=\"Alumni\"><img src=\"{{ASSET}}people-1-3.webp\" alt=\"\" loading=\"lazy\" decoding=\"async\"></a>",
+        "kind": "section",
+        "heading": ""
+      }
+    ]
+  },
+  "people/professor": {
+    "title": "Professor",
+    "source_url": "https://sites.google.com/view/scmda/people/professor",
+    "blocks": [
+      {
+        "html": "<p>Profile</p><ul><li><p>Donghyun Choi <a href=\"https://scholar.google.com/citations?user=SmdEw-MAAAAJ&amp;hl=en\">(click for detail)</a></p><ul><li><p>Chung-Ang University, Seoul, Korea</p><ul><li><p>Associate Professor  (March 2023 - Current)</p></li><li><p>Department Head of Global Logistics, The Graduate School of Human Resource Development (March 2023 - Current)</p></li></ul></li><li><p>Korea Aerospace University, Gyeonggido, Korea</p><ul><li><p>Associate Professor (September 2019 - Febrary 2023)</p></li><li><p>Assistant Professor (September 2013 - August 2019)</p></li></ul></li></ul></li></ul><ul><li><ul><li><p>Kansas State University, Manhattan, KS, U.S.A.</p><ul><li><p>Visiting Assistant Professor (August 2012 - May 2013)</p></li></ul></li></ul></li></ul><br><p>Education</p><ul><li><p>Ph.D., University of Nebraska Lincoln, USA (August 2012)</p></li></ul><p>Management Department (Major: Operations and Supply Chain Management)</p><p>Dissertation: Supply chain governance mechanisms, green supply chain, and organizational performance</p><ul><li><p>Ph.D. candidacy, Yonsei University, Graduate School of Business-Seoul, Korea (July 2008)</p></li></ul><p>Major: Operations Management</p><ul><li><p>MBA, Yonsei University Graduate School of Business-Seoul, Korea (August 2006)</p></li></ul><p>Specialization: Operations Management<br>Dissertation: Competitive Pricing Behavior Analysis: From Systemic Dynamics Perspective</p><ul><li><p>B.S., Yonsei University-Seoul, Korea (August 2004)</p></li></ul><p>Major: Business Administration</p><br><p>REASERCH INTERESTS</p><ul><li><p>Supply Chain Management</p></li><li><p>Social Network</p></li><li><p>Innovation</p></li><li><p>Green Operations Management</p></li><li><p>Open Innovation</p></li><li><p>Logistics</p></li><li><p>Air transportation</p></li></ul><br><p>Academic service</p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://kopoms.or.kr/\">한국생산운영관리학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.logistics.or.kr/html/\">한국로지스틱스학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.kscm.org/main/\">한국SCM 학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.klst.or.kr/html/\">물류과학기술학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.asgba.org/index.ink\">글로벌경영학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://koreaservice.or.kr/\">한국서비스경영학회</a> </p></li></ul>",
+        "kind": "section",
+        "heading": "Profile"
+      }
+    ]
+  },
+  "people/researcher": {
+    "title": "Researcher",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "blocks": [
+      {
+        "html": "<p>Ph.D Students</p>",
+        "kind": "section",
+        "heading": "Ph.D Students"
+      },
+      {
+        "html": "<p>Dahyun Park</p><ul><li><p>Ph.D. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><h3>Education</h3><ul><li><p>M.S. in Korea Aerospace University</p></li></ul><ul><li><p>Aviation Management (2022) </p></li></ul><ul><li><ul><li><p>Master’s Thesis:  “An Analysis of Factors Influencing Air Cargo Rates Using Text Mining: Focus on U.S. L.A. and European Frankfurt Routes” (2022)</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Service Operations Management</p></li><li><p>Air Cargo Market Analysis</p></li><li><p>Text Mining &amp; Data-Driven Logistics Research</p></li></ul><h3>Research Projects &amp; Consulting Participation</h3><ul><li><p>Feasibility Study for Entering the U.S. E-commerce Market</p></li><li><p>Development of a Logistics Company Evaluation Framework through Process-Oriented Reinterpretation of Logistics Functions</p></li></ul><h3>Publications &amp; Conference Presentations</h3><ul><li><p>Analysis of Factors Influencing Air Cargo Rates Using Text Mining: Focus on L.A. and Frankfurt Routes, Korea Industrial Information Systems Society, June 2023</p></li><li><p>Keyword Trend Analysis of the Aviation Industry During the COVID‑19 Period Using Text Mining, Korea Industrial Information Systems Society, April 2022</p></li><li><p>The Impact of Job Crafting on Person–Job Fit and Job Satisfaction: Focus on Ground Staff of LCC Airlines, Korea Industrial Information Systems Society Conference, December 2020</p></li></ul>",
+        "kind": "profile",
+        "heading": "Dahyun Park"
+      },
+      {
+        "html": "<p>Sewook Jung</p><ul><li><p>Ph.D. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><h3>Education</h3><ul><li><ul><li><p>MBA in Pennsylvania State University (2008)</p><ul><li><p>Primary Portfolio: Supply Chain Management</p></li></ul></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>International Transportation</p></li><li><p>Supply Chain Planning</p></li><li><p>Operations Management</p></li></ul><h3>Research Projects &amp; Consulting Participation</h3><ul><li><p>Air Cargo Demand Forecasting and Market Analysis for the New Daegu–Gyeongbuk Airport</p></li><li><p>Feasibility Study and Demand Analysis for Launching International Routes at Pohang–Gyeongju Airport</p></li></ul><h3>Publications &amp; Conference Presentations</h3><ul><li><ul><li><p>The Impact of Digital Capabilities on Export Performance of SMEs: Focusing on the Moderating Effect of Technostress, Journal of Trade Studies, 49(5), December 2024</p></li><li><p>Foundational Analysis to Recommend Regular Freighter Lanes: A Case Study of a New Regional Airport, Decision Sciences Institute Conference, November 2024</p></li><li><p>Landside Accessibility to the New Daegu–Gyeongbuk Airport, Korean Academic Society of Business Administration Convergence Conference, pp. 725–735, August 2024</p></li></ul></li></ul>",
+        "kind": "profile",
+        "heading": "Sewook Jung"
+      },
+      {
+        "html": "<p>Inho Kim </p><ul><li><p>Managing Director, FedEx Logistics Korea</p></li><li><p>Ph.D. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><h3>Education</h3><ul><li><p>MBA  in Sungkyunkwan University</p></li></ul><h3>Research Interests</h3><ul><li><p>The Role of Freight Forwarders under Rising Protectionism Global Logistics Strategy</p></li><li><p>International Trade Policy and Supply Chain Implications</p></li></ul><br>",
+        "kind": "profile",
+        "heading": "Inho Kim"
+      },
+      {
+        "html": "<h2>Doyeon Kwon</h2><p>Education</p><ul><li><p>M.S. in Chung-Ang University</p><ul><li><p>International Trade &amp; Logistics (2025)</p></li></ul></li></ul>",
+        "kind": "profile",
+        "heading": "Doyeon Kwon"
+      },
+      {
+        "html": "<h3>Yoonho Choi</h3><p lang=\"ko\">박사과정</p>",
+        "kind": "profile",
+        "heading": "Yoonho Choi",
+        "anchor": "최윤호"
+      },
+      {
+        "html": "<p>Master Students</p>",
+        "kind": "section",
+        "heading": "Master Students"
+      },
+      {
+        "html": "<h2>Jaehyu Jung</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><br><p>Education</p><ul><li><p>B.A in Soonchunhyang University</p><ol><li><ul><li><p>(Major) International Trade &amp; Commerce, (Double Major) Smart Logistics (2019-2025)  </p></li></ul></li></ol></li></ul><br><h3>Research Interests</h3><ul><li><p>Physical Internet (PI) and Collaborative Logistics Networks</p></li><li><p>Supply Chain Finance (SCF) and Digital Logistics Information</p></li><li><p>International Transportation Industry</p></li><li><p>ESG and Sustainable Logistics</p></li></ul><br><p>Research Projects &amp; Consulting Participation</p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">고객중심 철도 서비스 개선 및 회원제도 개편 방안 연구용역, 한국철도공사, 2026</p></li><li lang=\"ko\"><p lang=\"ko\">새벽배송과 주7일 배송의 파급효과 관련 연구, 쿠팡, 2025</p></li></ul><br><h3>Publications</h3><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">정재휴·최동현 (2026). Physical Internet 물류 연구의 주요 주제영역과 시기별 비중 변화: LDA 기반 토픽모델링과 TF-IDF 분석. 로지스틱스연구, 1 - 22.</p></li><li lang=\"ko\"><p lang=\"ko\">Jung, J. H., &amp; Choi, D. (2026). Drone logistics-enabled humanitarian healthcare delivery: technology acceptance, stakeholder satisfaction and humanitarian supply chain performance. 경영학연구, 55(6), (Forthcoming)</p></li><li lang=\"ko\"><p lang=\"ko\">김준희·정재휴·최동현 (2025). 자율운항선박 도입 환경에서의 리스크 인식 중요도 비교 연구: 선주사와 보험사 관점을 중심으로. 경영컨설팅연구, 25(5), 329–339.</p></li></ul><br><h3>Conference Presentations</h3><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">Physical Internet 물류 연구의 주요 주제영역과 시기별 비중 변화: LDA 기반 토픽모델링과 TF-IDF 분석, (사)한국로지스틱스학회 2026 추계학술대회 LAPI 특집호 특별세션, 2026.10</p></li><li lang=\"ko\"><p lang=\"ko\">물류기업 유형에 따른 ESG 경영 인식 및 수행수준 비교분석: 해운·항만물류기업과 육상물류기업 종사자를 중심으로, (사)한국국제상학회 2026 추계학술대회, 2026.10</p></li><li lang=\"ko\"><p lang=\"ko\">Research Trends and Topic Evolution in Physical Internet Logistics: LDA-Based Topic Modeling and TF-IDF Analysis (포스터), 제3회 중앙대학교 일반대학원 학술제, 2026.10</p></li><li lang=\"ko\"><p lang=\"ko\">Physical AI 기반 인천항 컨테이너 반출입 예외 상황 사전탐지 및 스마트 게이트 운영지원 시뮬레이션, 제16회 KSCM 대학(원)생 산업응용 프로젝트 경진대회, 한국SCM학회 2026 춘계학술대회, 2026.06</p></li><li lang=\"ko\"><p lang=\"ko\">HS Code 기반 항공·해상운송 경합 품목의 선택속성에 관한 연구: 컨조인트 분석을 중심으로, (사)글로벌경영학회 2026 춘계학술대회, 2026.05</p></li><li lang=\"ko\"><p lang=\"ko\">2025 제5차 해운항만물류 전문인력 양성사업(성과기반 고급인력과정) 사업성과 발표회, 한국해양수산개발원(KMI), 2025.12</p></li><li lang=\"ko\"><p lang=\"ko\">자율운항선박 도입 환경에서의 리스크 인식 중요도 비교 연구: 선주사와 보험사 관점을 중심으로, 중앙대학교 해운항만물류 전문인력 양성사업 20주년 기념 학술행사 「글로벌 해운항만물류의 디지털전환(DX)과 지속가능성(Sustainability): 도전과 전망」 해운 분과, 중앙대학교, 2025.11</p></li><li lang=\"ko\"><p lang=\"ko\">중소기업 Physical Internet(PI) 네트워크 참여 의향 결정요인 연구: 서비스 품질, 신뢰, 인식 요인 중심 실증 연구, (사)한국로지스틱스학회 2025 추계학술대회, 2025.11</p></li><li lang=\"ko\"><p lang=\"ko\">의료물품 드론물류의 공급망관리 성과에 관한 연구: 고객만족을 중심으로, (사)한국로지스틱스학회 2025 춘계학술대회, 2025.05</p></li><li lang=\"ko\"><p lang=\"ko\">FTA 체제 내 국제물류운송의 친환경 최적화 전략 우선순위 평가에 관한 연구, (사)한국무역학회 2024 동계정례학술대회, 2024.12</p></li></ul><br><h3>Awards</h3><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">(사)한국로지스틱스학회 2026 추계학술대회 LAPI 특집호 우수논문상, 2026.10</p></li><li lang=\"ko\"><p lang=\"ko\">제3회 중앙대학교 일반대학원 학술제 중앙대학교 대학원 동문회장상, 2026</p></li><li lang=\"ko\"><p lang=\"ko\">제16회 KSCM 대학(원)생 산업응용 프로젝트 경진대회 심사위원장상, 한국SCM학회, 2026.06</p></li><li lang=\"ko\"><p lang=\"ko\">(사)글로벌경영학회 2026 춘계학술대회 우수논문상, 2026.05</p></li><li lang=\"ko\"><p lang=\"ko\">BK21 대학원혁신사업 「대학원생이 디자인하는 비교과 프로그램 공모전」 우수상, 중앙대학교 대학원, 2026.05</p></li><li lang=\"ko\"><p lang=\"ko\">2025 제5차 해운항만물류 전문인력 양성사업 사업성과 발표회 한국국제물류협회 회장상, 2025.12</p></li><li lang=\"ko\"><p lang=\"ko\">(사)한국로지스틱스학회 2025 추계학술대회 우수논문상, 2025.11</p></li><li lang=\"ko\"><p lang=\"ko\">(사)한국무역학회 2024 동계정례학술대회 신진학자 우수논문상, 2024.12</p></li></ul>",
+        "kind": "profile",
+        "heading": "Jaehyu Jung"
+      },
+      {
+        "html": "<h2>Gyubin Kim</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (taking a semester off)</p></li></ul><p>Education</p><ul><li><p>B.A. in Duksung women's University</p><ul><li><p>(Major) International Trade, (Double Major) Chinese Language and Literature (2024)</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Logistics Network</p></li><li><p>Supply Chain Management</p></li><li><p>AIr Logistics</p></li></ul>",
+        "kind": "profile",
+        "heading": "Gyubin Kim"
+      },
+      {
+        "html": "<h2>Buyanbeleg Mendsaikhan</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><p>Education</p><ul><li><p>B.A. in INHA University</p><ul><li><p>(Major) Asia Pacific School of Logistics, (Double Major) Korean Language &amp; Culture (2024)</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Multimodal Transportation</p></li><li><p>Cross-Border Logistics</p></li><li><p>Air Cargo Logistics</p></li></ul>",
+        "kind": "profile",
+        "heading": "Buyanbeleg Mendsaikhan"
+      },
+      {
+        "html": "<h2>Phan Thuy Linh</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><p>Education</p><ul><li><p>B.A. in University of Bedfordshire</p><ul><li><p>BSc in Marketing (2022)</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Port Efficiency Anaysis</p></li><li><p>Port Network Analysis and Multilayer Network Analysis (SNA)</p></li><li><p>Data Envelopment Analysis (DEA) &amp; Network Data Envelopment Analysis (Network DEA)</p></li><li><p>Global Maritime Shipping Network and Container Port Competitiveness</p></li><li><p>A Hybrid Methodology for Port Performance Evaluation (PCA–Clustering–DEA)</p></li></ul><h3>Research Projects &amp; Consulting Participation</h3><ul><li><p>An Efficiency Evaluation Study Considering Port Network Characteristics</p></li><li><p>A Comparative Analysis Project of Major Container Ports in Asia</p></li><li><p>A Study on Identifying Port Peer Groups Similar to the Port of Haiphong and Conducting Benchmarking Analysis</p></li></ul>",
+        "kind": "profile",
+        "heading": "Phan Thuy Linh"
+      },
+      {
+        "html": "<h2>Huiting Liu</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><p>Education</p><h3>Research Interests</h3><ul><li><p>E-commerce Ligistics</p></li><li><p>Platform based Logistics</p></li><li><p>Supply Chain Management</p></li></ul>",
+        "kind": "profile",
+        "heading": "Huiting Liu"
+      },
+      {
+        "html": "<h2>June Zhuo</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><p>Education</p><ul><li><p>B.A. in Yanbian University</p><ul><li><p>(Major) Logistics Management (2024)</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Digital Transformation</p></li><li><p>ESG</p></li><li><p>Supply Chain Management</p></li></ul>",
+        "kind": "profile",
+        "heading": "June Zhuo"
+      },
+      {
+        "html": "<h2>Kyoungran Bae</h2>",
+        "kind": "profile",
+        "heading": "Kyoungran Bae"
+      },
+      {
+        "html": "<h2>Xueting Feng</h2>",
+        "kind": "profile",
+        "heading": "Xueting Feng"
+      },
+      {
+        "html": "<h2>Jaewon Heo</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><p>Education</p><ul><li><p>B.A in Tongmyeong University</p><ol><li><ul><li><p>(Major) Port Logistics System (2020-2025)  </p></li></ul></li></ol></li></ul><h3>Research Interests</h3><ul><li><p>Maritime Shipping Network</p></li><li><p>Port Logistics System</p></li><li><p>Container Logistics</p></li></ul><h3>Research Projects</h3><ul><li><p>Consultancy for Establishing an O2O Port Logistics Industry-Academic-Local Cooperation Sandbox Roadmap, BPA(Busan Port Authority), 2024</p></li></ul><h3>Publications</h3><ul><li><p>Heo, J. W., Hwang, Y. E. &amp; D Choi. (2026). Hierarchical Network Structure Analysis of the Semiconductor Supply Chain: Focusing on a Comparison Before and After Supply Chain Risks. Journal of the Korean Society of Supply Chain Management ISSN, 26(1), 59-70.</p></li><li><p>Han, G. H., Heo, J. W. &amp; D Choi. (2026). Carrier Selection Factors of Freight Forwarders: Evidence from Domestic and Foreign Shipping Lines. Journal of Korea Production and Operations Management Society, 37(3), 409-429.</p></li></ul>",
+        "kind": "profile",
+        "heading": "Jaewon Heo"
+      },
+      {
+        "html": "<h2>Jinseo Hong</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><p>Education</p><ul><li><p>B.A. in Kyonggi University</p><ul><li><p>(Major) Business Administration, (Double Major) Industrail &amp; Systems Engineering (2026)</p></li></ul></li></ul><p>Research Interests</p><ul><li><p>Supply Chain Management</p></li><li><p>Operation Management</p></li><li><p>Air Cargo Management</p></li><li><p>Cold-Chain Management</p></li></ul>",
+        "kind": "profile",
+        "heading": "Jinseo Hong"
+      },
+      {
+        "html": "<h2>Taekyum Lee</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li><li><p>TRANSALL CO.,LTD(2023~2025) Air cargo consolidation operations. (USA &amp; Latin America Region)</p></li></ul><p>Education</p><ul><li><p>B.A. in Sahmyook University</p><ul><li><p>(Major) Management Information System (2024)</p></li></ul></li></ul><p>Research Interests</p><ul><li><p>International Transportation management</p></li><li><p>Supply chain management</p></li></ul>",
+        "kind": "profile",
+        "heading": "Taekyum Lee"
+      },
+      {
+        "html": "<p>Undergraduate Students</p>",
+        "kind": "section",
+        "heading": "Undergraduate Students"
+      },
+      {
+        "html": "<h2>Sia Yun</h2><ul><li><p>Undergraduate Research Assistant, Department of International Logistics, Chung-Ang University (in progress)</p></li></ul>",
+        "kind": "profile",
+        "heading": "Sia Yun"
+      },
+      {
+        "html": "<h2>Yuyeon Choi</h2><ul><li><p>Undergraduate Research Assistant, Department of International Logistics, Chung-Ang University (in progress)</p></li></ul><p>Research Interest</p><ul><li><p>Intra Logistics</p></li></ul>",
+        "kind": "profile",
+        "heading": "Yuyeon Choi"
+      },
+      {
+        "html": "<h2>Ye-Eun Hwang</h2><ul><li><p>Undergraduate Research Assistant, Department of International Logistics, Chung-Ang University (in progress)</p></li></ul><p>Research Interest</p><ul><li><p>Data- and AI-Driven Analysis in Supply Chain and Logistics</p></li><li><p>Global Supply Chains and Logistics Networks</p></li><li><p>Supply Chain Disruptions, Bottlenecks, and Resilience</p></li></ul><h3>Research Projects &amp; Consulting Participation</h3><ul><li><p>Simulation-based Optimization of Elevator Bottlenecks in Campus Buildings</p></li><li><p>Subway Station-based AI &amp; Robotics Integrated Reusable Container Collection Logistics Service</p></li><li><p>Impacts of Early-Morning Delivery and 7-day Delivery Systems</p></li></ul><p>Publications &amp; Conference Presentations</p><ul><li><p>An Analysis of the Factors Influencing SME's Network Participation Intention in the Physical Internet, Korea Logistics Society Fall Conference, 2025</p></li></ul>",
+        "kind": "profile",
+        "heading": "Ye-Eun Hwang"
+      },
+      {
+        "html": "<h2>Hamin Jeon</h2><ul><li><p>Undergraduate Research Assistant, Department of International Logistics, Chung-Ang University (in progress)</p></li></ul><p>Research Interest</p><ul><li><p>Supply Chain Optimization</p></li><li><p>Logistics Network Design &amp; Urban Logistics</p></li><li><p>Sypply Chain Risk Analysis</p></li><li><p>Data-Driven Logistics Decision Making</p></li></ul><h3>Research Projects &amp; Consulting Participation</h3><ul><li><p>Inventory Optimization through Influenza Demand Forecasting Model Development</p></li><li><p>Supply Chain Risk Assessment through Automobile Sales Elasticity Analysis</p></li><li><p>Development of a Rider Profit-Optimized Hyperlocal Delivery Platform “Gagga”</p></li><li><p>Design of a Demand-Based Urban Logistics Transportation System in Seoul Using Subway Lines 9 and 4</p></li></ul>",
+        "kind": "profile",
+        "heading": "Hamin Jeon"
+      },
+      {
+        "html": "<h2>Seungchan Kim</h2><ul><li><p>Undergraduate Research Assistant, Department of International Logistics, Chung-Ang University (in progress)</p></li></ul><p>Research Interest</p><ul><li><p>Transportation Optimization in Supply Chain Network</p></li><li><p>Decision-making frameworks for Optimization-based decisions</p></li><li><p>Data-Driven Logistics Network Analysis and Design</p></li></ul>",
+        "kind": "profile",
+        "heading": "Seungchan Kim"
+      }
+    ]
+  },
+  "people/alumni": {
+    "title": "Alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "blocks": [
+      {
+        "html": "<h2>Wonsik Lee</h2><h3>Education</h3><ul><li><p>Ph.D. in Korea Aerospace University</p></li></ul><ul><li><p>Logistics Major, Department of Air Transport and Logistics(2022)</p></li></ul><ul><li><p>M.S. in Yonsei University</p></li></ul><ul><li><p>Business Administration</p></li></ul><h3>Research Interests</h3><ul><li><p>TMS</p></li><li><p>Dangerous Goods</p></li></ul><br>",
+        "kind": "profile",
+        "heading": "Wonsik Lee"
+      },
+      {
+        "html": "<h2>Hyeonho Kim</h2><ul lang=\"ko\"><li><p>INHA Technical College </p><ul><li><p>Professor, Department of Logistics Systems (2024-)</p></li></ul></li><li lang=\"ko\"><p lang=\"ko\">철도공사</p></li><li lang=\"ko\"><p lang=\"ko\">CJ  대한통운</p></li></ul><h3>Education</h3><ul><li><p>Ph.D. in Korea Aerospace University</p></li></ul><ul><li><p>Logistics Major, Department of Air Transport and Logistics (2023)</p><ul><li><p>Doctoral Dissertation: \"The Study on Establishing a Global Supply Chain for Cross Border E-Commerce Export : Considering the Logistics-related Uncertaint\" (2023)</p></li></ul></li></ul><ul><li><p>M.S. in Yonsei University</p></li></ul><ul><li><p>Business Administration</p></li></ul><h3>Research Interests</h3><ul><li><p>Inventory Management </p></li><li><p>Demand Forecasting</p></li><li><p>System Dynamics </p></li></ul>",
+        "kind": "profile",
+        "heading": "Hyeonho Kim"
+      },
+      {
+        "html": "<h2>Frederike</h2><h3>Education</h3><ul><li><p>M.S. in Korea Aerospace University</p></li></ul><ul><li><p>Logistics Major, Department of Air Transport and Logistics (2023)</p><ul><li><p>Master's Thesis: \"COMPARISON OF AIR CARGO NETWORK AND AIRPORT EFFICIENCY: FROM A PERSPECTIVE OF SOCIAL NETWORK ANALYSIS AND DATA ENVELOPMENT ANALYSIS\" (2023)</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Logistics</p></li><li><p>Supply Chain Management</p></li></ul>",
+        "kind": "profile",
+        "heading": "Frederike"
+      },
+      {
+        "html": "<h2>Junghyu Choi</h2><ul><li><p>Researcher, Transportation and Logistics Research Institute </p></li></ul><h3>Education</h3><ul><li><p>M.S. in Korea Aerospace University</p></li></ul><ul><li><p>Logistics Major, Department of Air Transport and Logistics (2018)</p></li><li><p>Master's Thesis: \"A Study on the Effectiveness of Integrated Logistics Company Certification\" (2018)</p></li></ul><ul><li><p>B.A. in Korea Aerospace University</p><ul><li><p>Logistics Major, Department of Air Transport and Logistics</p></li></ul></li></ul><br>",
+        "kind": "profile",
+        "heading": "Junghyu Choi"
+      },
+      {
+        "html": "<h2>Duyoung Jung</h2><ul><li><p>IKEA Korea</p></li></ul><h3>Education</h3><ul><li><p>M.S. in Korea Aerospace University</p><ul><li><p>Department of Transportation and Logistics (2016)</p></li><li><p>Master's Thesis: \"Study on vitalization of regional airport through air logistics network Analysis \" (2016)</p></li></ul></li><li><p>B.A. in INHA University</p><ul><li><p>Department of Philosophy </p></li></ul></li></ul>",
+        "kind": "profile",
+        "heading": "Duyoung Jung"
+      },
+      {
+        "html": "<h2>Myeongsik Seo</h2><ul><li><p>Shinsegae Department Store </p></li></ul><h3>Education</h3><ul><li><p>M.S. in Korea Aerospace University</p><ul><li><p>Department of Air Transport and Logistics (2017)</p></li><li><p>Master's Thesis: \"Effect on Corporation’s Performance and Logistics by developing Distribution Industry to Omni-Channel\" (2017)</p></li></ul></li><li><p>B.A. in Korea Aerospace University</p><ul><li><p>Department of Air Transport and Logistics</p></li></ul></li></ul>",
+        "kind": "profile",
+        "heading": "Myeongsik Seo"
+      },
+      {
+        "html": "<h2>Minseok Kim</h2><ul><li><p>Kim&amp;Chang</p></li></ul><h3>Education</h3><ul><li><p>M.S. in Chung-Ang University</p></li></ul><ul><li><p>International Trade &amp; Logistics (2024)</p></li></ul><ul><li><p>B.A. in Korea Aerospace University</p><ul><li><p>Department of Air Transport and Logistics</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Logistics Network</p></li><li><p>Supply Chain Management</p></li></ul><h3>Research Projects &amp; Consulting Participation</h3><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">해운분야 탄소저감 규제이행과 대량화주 탄소저감을 위한 해운 - 대량화주 협력방안 연구</p></li><li lang=\"ko\"><p lang=\"ko\">서북도서 물류비 산출 및 통합물류체계 구축연구</p></li><li lang=\"ko\"><p lang=\"ko\">이커머스 기업의 친환경 포장을 통한 경쟁력 확보 방안: ESG 관점으로</p></li><li lang=\"ko\"><p lang=\"ko\">포스트 코로나 등 환경변화에 따른 인천공항 중장기 개발전략 재정비 용역</p></li><li lang=\"ko\"><p lang=\"ko\">방글라데시 다카국제공항 헬기장 설계 용역_ 타당성 평가</p></li><li lang=\"ko\"><p lang=\"ko\">통합신공항 및 의성군 항공물류 활성화 방안</p></li><li lang=\"ko\"><p lang=\"ko\">무안국제공항 항공물류 시스템 특화 기반 구축</p></li><li lang=\"ko\"><p lang=\"ko\">국가물류통합정보센터 미래 발전방안</p></li></ul><h3>Publications &amp; Conference Presentations</h3><ul><li><p>A Study on Strategies for Enhancing Competitiveness through Eco-Friendly Packaging in E-commerce Firms. Korean Journal of Logistics, 2023</p></li><li><p>An Analysis of Supply Chain of Internal Combustion Engine Car and Electric Vehicle Using Network Analysis. Korean Journal of Logistics, 31(5), 17-29. October 2023</p></li></ul>",
+        "kind": "profile",
+        "heading": "Minseok Kim"
+      },
+      {
+        "html": "<h2>Jiwoo Shin</h2><ul><li><p>Samsung Electronics</p></li></ul><h3>Education</h3><ul><li><p>M.S. in Chung-Ang University</p></li></ul><ul><li><p>International Trade &amp; Logistics (2024)</p></li></ul><ul><li><p>B.A. in Korea Aerospace University</p><ul><li><p>Department of Air Transport and Logistics</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Aviation Logistics</p></li><li><p>Supply Chain Management</p></li></ul><h3>Research Projects &amp; Consulting Participation</h3><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">가덕도 신공항 사전타당성 조사</p></li><li lang=\"ko\"><p lang=\"ko\">포스트 코로나 등 환경변화에 따른 인천공항 중장기 개발전략 재정비 용역</p></li><li lang=\"ko\"><p lang=\"ko\">서북도서 물류비 산출 및 통합물류체계 구축연구</p></li><li lang=\"ko\"><p lang=\"ko\">물류 기업의 인도네시아 진출 타당성 분석</p></li></ul>",
+        "kind": "profile",
+        "heading": "Jiwoo Shin"
+      },
+      {
+        "html": "<h2 lang=\"ko\">윤보영</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">중앙대학교 무역물류학과 석사 (2025)</p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">학위논문 :수출입 무역이 이산화탄소 배출에 미치는 영향 </p></li></ul></li><li lang=\"ko\"><p lang=\"ko\">중앙대학교 국제물류학과 학사 </p></li><li lang=\"ko\"><p lang=\"ko\">연구 관심사</p></li><li lang=\"ko\"><p lang=\"ko\">참여과제 </p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">포스트 코로나 등 환경변화에 따른 인천공항 중장기 개발전략 재정비 용역</p></li></ul></li><li lang=\"ko\"><p lang=\"ko\">논문 및 학회발표</p></li></ul>",
+        "kind": "profile",
+        "heading": "윤보영"
+      },
+      {
+        "html": "<h2 lang=\"ko\">유지원</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\"> 중앙대학교 글로벌물류학과 석사</p></li></ul>",
+        "kind": "profile",
+        "heading": "유지원"
+      },
+      {
+        "html": "<h2 lang=\"ko\">김준희</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\"> 중앙대학교 글로벌물류학과 석사</p></li></ul>",
+        "kind": "profile",
+        "heading": "김준희"
+      },
+      {
+        "html": "<h2 lang=\"ko\">왕기</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">중앙대학교 무역물류학과 석사</p></li><li lang=\"ko\"><p lang=\"ko\">항공대학교 항공교통물류학부 학사</p></li><li lang=\"ko\"><p lang=\"ko\">연구 관심사</p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">이커머스 </p></li></ul></li><li lang=\"ko\"><p lang=\"ko\">참여과제 </p></li><li lang=\"ko\"><p lang=\"ko\">논문 및 학회발표</p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">이커머스 물류 단계별 특성이 중국 소비자 만족도와 충성도에 미치는 영향 분석,  로지스틱스 추계학술대회 </p></li></ul></li></ul>",
+        "kind": "profile",
+        "heading": "왕기"
+      },
+      {
+        "html": "<h2 lang=\"ko\">전한슬</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">싱가폴 항공 근무 </p></li><li lang=\"ko\"><p lang=\"ko\">항공대학교 경영학과 학사(2017)</p></li><li lang=\"ko\"><p lang=\"ko\">학부 연구생</p></li></ul>",
+        "kind": "profile",
+        "heading": "전한슬"
+      },
+      {
+        "html": "<h2 lang=\"ko\">권오현</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">이마트 근무</p></li><li lang=\"ko\"><p lang=\"ko\">항공대학교 교통물류학부 학사(2017)</p></li><li lang=\"ko\"><p lang=\"ko\">학부 연구생</p></li></ul>",
+        "kind": "profile",
+        "heading": "권오현"
+      },
+      {
+        "html": "<h2 lang=\"ko\">안호철</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">기아자동차 근무</p></li><li lang=\"ko\"><p lang=\"ko\">항공대학교 교통물류학부 학사(2019)</p></li><li lang=\"ko\"><p lang=\"ko\">학부 연구생</p></li></ul>",
+        "kind": "profile",
+        "heading": "안호철"
+      },
+      {
+        "html": "<h2 lang=\"ko\">이수림</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">현대 글로비스 근무</p></li><li lang=\"ko\"><p lang=\"ko\">항공대학교 항공교통물류학부 학사 (2022)</p></li><li lang=\"ko\"><p lang=\"ko\">학부연구생</p></li></ul>",
+        "kind": "profile",
+        "heading": "이수림"
+      },
+      {
+        "html": "<h2 lang=\"ko\">오동령</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">항공대학교 항공교통물류학부 재학중</p></li><li lang=\"ko\"><p lang=\"ko\">학부연구생</p></li><li lang=\"ko\"><p lang=\"ko\">연구 관심사</p></li></ul>",
+        "kind": "profile",
+        "heading": "오동령"
+      },
+      {
+        "html": "<h2 lang=\"ko\">문가람</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">대한항공 근무</p></li><li lang=\"ko\"><p lang=\"ko\">항공대학교 항공교통물류학부 석사과정</p></li><li lang=\"ko\"><p lang=\"ko\">연구 관심사</p><ul lang=\"ko\"><li><p>ESG</p></li><li lang=\"ko\"><p lang=\"ko\">항공 물류</p></li></ul></li><li lang=\"ko\"><p lang=\"ko\">참여 과제 </p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">가덕도 신공항 사전타당성 조사</p></li><li lang=\"ko\"><p lang=\"ko\">무안국제공항 항공물류 시스템 특화 기반 구축</p></li></ul></li></ul>",
+        "kind": "profile",
+        "heading": "문가람"
+      },
+      {
+        "html": "<h2 lang=\"ko\">김나현</h2><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">중앙대학교 국제물류학과</p></li></ul>",
+        "kind": "profile",
+        "heading": "김나현"
+      },
+      {
+        "html": "<h2>Jingyu Eo</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><p>Education</p><ul><li><p>B.A. in International Logistics (2018-2024)</p><ul><li><p>Pyeong-Taek University</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Logistics Network</p></li><li><p>Supply Chain Management</p></li><li><p>Sea&amp;Air, Air Cargo Management</p></li></ul><h3>Publications &amp; Conference Presentations</h3><ul><li><p>A Strategic Analysis of Critical Factors in Developing the Secondary Battery Supply Chain Using AHP, Korea Logistics Society, 33(5), 83-95., October 2025</p></li><li><p>Analysis of Priority Factors for Sea＆Air Integration between Gadeokdo New Airport and Busan Port: A Conjoint Analysis Approach</p></li></ul>",
+        "kind": "profile",
+        "heading": "Jingyu Eo"
+      },
+      {
+        "html": "<h2>Arynova Zhanylai Bakytovna</h2><ul><li><p>M.S. Student, Department of International Trade &amp; Logistics, Chung-Ang University (in progress)</p></li></ul><p>Education</p><ul><li><p>B.A. in Kyrgyz Republic OSH PEDAGOGIC STATE University</p><ul><li><p>Physical-Mathematical Education (2023)</p></li></ul></li></ul><h3>Research Interests</h3><ul><li><p>Port Logistics</p></li><li><p>Marintime Transportation</p></li><li><p>Supply Chain Management</p></li></ul><h3>Publications &amp; Conference Presentations</h3><ul><li><p>An Analysis of Container Port Efficiency and the Role of Shipping Alliances</p></li></ul>",
+        "kind": "profile",
+        "heading": "Arynova Zhanylai Bakytovna"
+      }
+    ]
+  },
+  "research": {
+    "title": "Research",
+    "source_url": "https://sites.google.com/view/scmda/research",
+    "blocks": [
+      {
+        "html": "<h2>Research topics</h2><ul><li><p>Logistics, Supply chain management, E-commerce study, ESG,  Automotive supply chain, Social network analysis, Air cargo</p></li></ul>",
+        "kind": "section",
+        "heading": "Research topics"
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projects",
+    "source_url": "https://sites.google.com/view/scmda/projects",
+    "blocks": [
+      {
+        "html": "<p>Ongoing Projects</p><p>2024-2026</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">반도체 공급망 구조 분석 (2024-2026)</p></li></ul></li></ul>",
+        "kind": "section",
+        "heading": "Ongoing Projects"
+      },
+      {
+        "html": "<p>Completed Projects</p><p>2024</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">인천국제공항 지상조업 장비 효율화 방안 컨설팅 연구  </p></li><li lang=\"ko\"><p lang=\"ko\">경주 -포항 공항 부정기선 취항 수요 연구 </p></li><li lang=\"ko\"><p lang=\"ko\">포스트 코로나 등 환경변화에 따른 인천공항 중장기 개발전략 재정비 용역 (인천공항공사, 2022~2024)</p></li></ul></li></ul><p>2023</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">서북도서 물류비 산출 및 통합물류체계 구축연구</p></li><li lang=\"ko\"><p lang=\"ko\">물류 기업의 인도네시아 진출 타당성 분석</p></li><li lang=\"ko\"><p lang=\"ko\">해운분야 탄소저감 규제이행과 대량화주 탄소저감을 위한 해운 - 대량화주 협력방안 연구</p></li></ul></li></ul><p>2022 </p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">가덕도 신공항 사전타당성 조사 (국토교통부, 2021~2022)</p></li><li lang=\"ko\"><p lang=\"ko\">이커머스 기업의 친환경 포장을 통한 경쟁력 확보 방안 :  ESG 관점으로 </p></li><li lang=\"ko\"><p lang=\"ko\">방글라데시 다카국제공항 헬기장 설계 용역_ 타당성 평가</p></li><li lang=\"ko\"><p lang=\"ko\">스마트뮬류 /e-커머스 (전자상거래 ) 육성 전략수립 연구 용역 </p></li><li lang=\"ko\"><p lang=\"ko\">무안국제공항 항공물류 시스템 특화 기반 구축 </p></li></ul></li></ul><p>2021</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">프로세스 관점의 물류 기능 재해석을 통한 물류 기업 평가 프레임 워크 구축</p></li><li lang=\"ko\"><p lang=\"ko\">‘싱가포르 전자상거래 시장 화주-물류기업 동반 진출을 위한’ 경쟁력 있는 물류서비스 제공을 통한 중소 화주의 판로 개척 컨설팅</p></li><li lang=\"ko\"><p lang=\"ko\">국가물류통합정보센터 미래 발전방안 마련 연구용역 </p></li></ul></li></ul><p>2020</p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">옴니채널 서비스 시스템 설계를 위한 시뮬레이션 기반 방법론 개발</p></li><li lang=\"ko\"><p lang=\"ko\">상생협력 공급사슬 네트워크 형성의 행동학적 영향 분석 연구: 다중플레이어 게임 설계 및 참여자 생체 신호 분석 플랫폼 구축 연구 </p></li><li lang=\"ko\"><p lang=\"ko\">미국 전자상거래 시장 진출 타당성 검토 </p></li><li lang=\"ko\"><p lang=\"ko\">군 의사결정 지원 모델 </p></li></ul><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">태국 물류기업 진출 타당성 검토 연구</p></li><li lang=\"ko\"><p lang=\"ko\">인천공항 FDI 투자 검토 </p></li><li lang=\"ko\"><p lang=\"ko\">지방공항과 연계한 항공기 제조사 유치방안 연구용역 </p></li></ul></li></ul><p>2019 </p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">인천공항 운영 매뉴얼 수립용역</p></li><li lang=\"ko\"><p lang=\"ko\">가나 ICD 타당성 검토 </p></li><li lang=\"ko\"><p lang=\"ko\">군 드론 운용시스템 구축 방안 </p></li><li lang=\"ko\"><p lang=\"ko\">대구·경북 통합신공항의 필요성 및 발전방향 연구용역 </p></li><li lang=\"ko\"><p lang=\"ko\">대구·경북 물류 특화공항 건설 기본구상 연구용역 </p></li><li lang=\"ko\"><p lang=\"ko\">상생협력 공급사슬 네트워크 형성의 행동학적 영향 분석 연구 : 다중플레이어 게임 설계 및 참여자 생체신호 분석 플랫폼 구축 </p></li></ul></li></ul><p>2018</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">통합물류센터 구축을 위한 물류네트워크 분석 및 도심 통합 배송망을 구축을 위한 경로문제 연구</p></li><li lang=\"ko\"><p lang=\"ko\">베트남 진출 방안 -통합 물류 센터 입지 선정 </p></li><li lang=\"ko\"><p lang=\"ko\">중-대기업 얼라이언스 해외 진출방안 모색 연구</p></li><li lang=\"ko\"><p lang=\"ko\">빅데이터 분석을 통한 산업별 공급사슬 구조 연구 </p></li><li lang=\"ko\"><p lang=\"ko\">데이터 분석을 이용한 물류 분야에서의 기술 혁신 분석 (한국항공대학교)</p></li></ul></li></ul><p>2017</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">베트남 육운시장 진출모색 방안에 대한 연구 (육상, 연안, 택배, 3PL) </p></li><li lang=\"ko\"><p lang=\"ko\">베트남 진출 동반 진출 방안 연구 (Lab2Market, LogisAll)</p></li><li lang=\"ko\"><p lang=\"ko\">인도네시아 진출 방안 연구 </p></li><li lang=\"ko\"><p lang=\"ko\">국가항행안전시설 개선 방안 연구 </p></li><li lang=\"ko\"><p lang=\"ko\">경북공항활성화 방안 연구</p></li><li lang=\"ko\"><p lang=\"ko\">공항활성화 및 항공물류 활성화 전략 수립  </p></li></ul></li></ul><p>2016</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">유통기능 효율화를 위한 물류발전 방안 연구</p></li><li lang=\"ko\"><p lang=\"ko\">우크라이나 물류시장 협력방안 연구</p></li><li lang=\"ko\"><p lang=\"ko\">인천공항 중장기 개발전략 재정비 용역, 인천공항공사</p></li><li lang=\"ko\"><p lang=\"ko\">무인기 기술을 활용한 군수 혁신 방안 연구</p></li><li lang=\"ko\"><p lang=\"ko\">무인 군수 시스템 개발, 정보통신산업진흥원</p></li><li lang=\"ko\"><p lang=\"ko\">국제물류 디렉토리 구축(베트남), 한국해양수산개발원</p></li></ul></li></ul><p>2015</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">중국진출 중소기업과 범한상 물류기업 간 연계모델 구축 연구, 한국해양수산개발원</p></li><li lang=\"ko\"><p lang=\"ko\">항공화물 보안체계 개선 검토 용역, 인천국제공항공사</p></li><li lang=\"ko\"><p lang=\"ko\">지방공항의 효울적 네트워크 구축방안 수립, 한국공항공사</p></li><li lang=\"ko\"><p lang=\"ko\">공항활성화 및 항공물류 활성화 방안 수립, 한국공항공사</p></li><li lang=\"ko\"><p lang=\"ko\">북한의 군수 인프라 철도 연구용역, 국방대학교 안보문제 연구소</p></li><li lang=\"ko\"><p lang=\"ko\">중견 중소기업의 중국시장 진출을 위한 범한상 물류체계 구축전략 수립연구, 한국 해양수산 개발원</p></li><li lang=\"ko\"><p lang=\"ko\">국제물류 디렉토리 구축, 한국해양수산개발원</p></li></ul></li></ul><p>2014</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">베트남 물류센터 설립관련 타당성 검토 ㈜세방</p></li><li lang=\"ko\"><p lang=\"ko\">인천국제공항물류단지 내 물류센터 비즈니스 모델 구축 </p></li><li lang=\"ko\"><p lang=\"ko\">• 중견기업 유형별 분석, 한국산업기술진흥원 </p></li><li lang=\"ko\"><p lang=\"ko\">물류센터 건설계획, ㈜은산해운항공 </p></li><li lang=\"ko\"><p lang=\"ko\">국제항공운수권 경제성 분석, 국토교통부</p></li></ul></li></ul><p>2013</p><ul lang=\"ko\"><li lang=\"ko\"><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">기업연구소 3만개 시대 『민간R&amp;D 지원정책 방향』 한국산업기술진흥협회</p></li><li lang=\"ko\"><p lang=\"ko\">전략적 표준정책 수립을 위한 국내 표준화 실태 데이터 구축 기반 조성 사업”의 심층연구중견기업 업종․유형별 분석 (사) 기술경영경제학회</p></li></ul></li></ul>",
+        "kind": "section",
+        "heading": "Completed Projects"
+      },
+      {
+        "html": "<h2>PRESENTATION</h2>",
+        "kind": "section",
+        "heading": "PRESENTATION"
+      },
+      {
+        "html": "<ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\">김민석, 임세혁. 이커머스 기업의 친환경 포장을 통한 경쟁력 확보 방안 (2023). 한국로지스틱스학회</p></li><li lang=\"ko\"><p lang=\"ko\">김민석. 네트워크 분석을 활용한 내연기관, 전기 자동차 공급망 분석 (2021). 한국로지스틱스학회</p></li><li lang=\"ko\"><p lang=\"ko\">최동현, 박다현, 항공사 지상직 직원의 잡 크래프팅이 개인-직무부합과 직장만족에 미치는 영향(2020). 한국생산관리학회 </p></li><li><p>J.S. Kim, D. Choi, H.R. Nam, M.S. An,  Study on Supply Chain Network Through Big Data Analysis(2018). Pan Pacific Conference, Seoul, Korea</p></li></ul>",
+        "kind": "section",
+        "heading": "김민석, 임세혁. 이커머스 기업의 친환경 포장을 통한 경쟁력 확보 방안 (2023). 한국로지스틱스학회"
+      },
+      {
+        "html": "<img src=\"{{ASSET}}projects-7-1.webp\" alt=\"Projects 원본 발표 자료 사진\" loading=\"lazy\" decoding=\"async\">",
+        "kind": "section",
+        "heading": ""
+      },
+      {
+        "html": "<h2>AWARDS</h2>",
+        "kind": "section",
+        "heading": "AWARDS"
+      },
+      {
+        "html": "<p lang=\"ko\">김민석, 임세혁 (2023) - 한국로지스틱스학회, &#x27;춘계학술대회&#x27;, 최우수논문상</p><p lang=\"ko\">임세혁, 김민석, 박기태, 오승재 (2022) - KMAC, &#x27;제 18회 경영혁신 대학(원)생 공모전&#x27;, 대상</p><p lang=\"ko\">김진성,  김민석, 임세혁 (2021) -  물류산업진흥재단, &#x27;제 8회 논문공모전&#x27;, 국토교통부 장관상 </p><p lang=\"ko\">김진성, 조민석 (2021) - 한국생산관리학회, &#x27;논문공모전 해운 항만분야 리스크 분석&#x27;, 우수상</p><p lang=\"ko\">김도경, 신지우,  최진용, 박기태 (2021) - 한국로지스틱스학회, &#x27;대학생 논문발표 경진대회&#x27;, 최우수논문상</p><p lang=\"ko\">김진성, 이용민, 김준희 (2021) - 한국공항공사, &#x27;2021년도  대학(원)생 논문공모전&#x27;, 장려상</p>",
+        "kind": "section",
+        "heading": "김민석, 임세혁 (2023) - 한국로지스틱스학회, '춘계학술대회', 최우수논문상"
+      }
+    ]
+  },
+  "references": {
+    "title": "References",
+    "source_url": "https://sites.google.com/view/scmda/references",
+    "blocks": [
+      {
+        "html": "<p lang=\"ko\">관련 기관</p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\"><a href=\"http://www.molit.go.kr/portal.do\">국토교통부</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"http://www.airport.co.kr/\">한국공항공사</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"http://www.airport.kr/co/ko/index.jsp\">인천공항공사</a></p></li></ul>",
+        "kind": "section",
+        "heading": "관련 기관"
+      },
+      {
+        "html": "<p lang=\"ko\">관련 기사</p><ul lang=\"ko\"><li lang=\"ko\"><p lang=\"ko\"><a href=\"http://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&amp;id=95078358\">2016 년 물류의 날</a> </p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://kocham.kr/notice/892?page=39\">2017 한베 물류 컨퍼런스</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.google.com/search?newwindow=1&amp;sca_esv=0cd8414acae759f0&amp;sxsrf=ANbL-n5pCGDhSrxcN9aNLhA8nS7FJYoR3Q:1777799541394&amp;q=%EC%A4%91%EC%95%99%EB%8C%80+%EC%B5%9C%EB%8F%99%ED%98%84+%EA%B5%90%EC%88%98&amp;tbm=nws&amp;source=lnms&amp;fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpaEWjvZ2Py1XXV8d8KvlI3ppPEReeCOS7s1VbbZz2TLt2sOibMbYx2XAHg-v8xM5VMjbOMePxx0DsGneV4EHbo4auS-fmOMcxin2r-QuH1WgHMiJrhy1oYDekAawa_SFIbuOCB6ieE_tLUQGYbXPuV2M4qvqV54G_b6kFx84RD2c63Ioqx3zlkTA4z38D60YoK6Os_w&amp;sa=X&amp;ved=2ahUKEwjQ5pWx45yUAxUwZPUHHfdzFB8Q0pQJegQIFhAB&amp;biw=1462&amp;bih=804&amp;dpr=2\">관련기사</a> </p></li></ul>",
+        "kind": "section",
+        "heading": "관련 기사"
+      },
+      {
+        "html": "<p lang=\"ko\">추천 도서</p><ul lang=\"ko\"><li><p><a href=\"https://en.wikipedia.org/wiki/The_Goal_%28novel%29\">The Goal</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"http://naver.com/bookdb/book_detail\">사회연결망분석</a> </p></li></ul>",
+        "kind": "section",
+        "heading": "추천 도서"
+      },
+      {
+        "html": "<p lang=\"ko\">관련 학회</p><ul lang=\"ko\"><li><p><a href=\"https://systemdynamics.org/membership/?gad_source=1&amp;gad_campaignid=15541210516&amp;gbraid=0AAAAACVfjiSir5tDJ2PIlnBkWrEy-n678&amp;gclid=Cj0KCQjw2MbPBhCSARIsAP3jP9zBlADMwqZUl2wphpMh43n4zol0HvfrzjkfDDQFmj5kNUPOtoA1oaIaAjnYEALw_wcB\">System dynamics society</a> </p></li><li><p><a href=\"https://decisionsciences.org/\">Decision Science Institute</a></p></li><li><p><a href=\"http://www.poms.org/\">Production and Operations Management</a> </p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://kopoms.or.kr/\">한국생산운영관리학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.logistics.or.kr/html/\">한국로지스틱스학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.kscm.org/main/\">한국SCM 학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.klst.or.kr/html/\">물류과학기술학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://www.asgba.org/index.ink\">글로벌경영학회</a></p></li><li lang=\"ko\"><p lang=\"ko\"><a href=\"https://koreaservice.or.kr/\">한국서비스경영학회</a> </p></li></ul>",
+        "kind": "section",
+        "heading": "관련 학회"
+      },
+      {
+        "html": "<p lang=\"ko\">참고 문헌 </p><ul><li><p><a href=\"https://ansperformance.eu/methodology/airport-capacity-utilisation/\">Airport Capacity Utilisation Methodology | Aviation Intelligence Portal</a> </p></li><li><p><a href=\"https://www.sciencedirect.com/book/9780128126578/airport-capacity-constraints-and-strategies-for-mitigation\">Airport Capacity Constraints And Strategies For Mitigation | ScienceDirect</a> </p></li><li><p><a href=\"https://www.sasig.org.uk/wp-content/uploads/2017/01/ACI-EUROPE-Synopsis-How-Airport-Capacity-Impacts-Air-Fares_Web-Version.pdf\">sasig.org.uk/wp-content/uploads/2017/01/ACI-EUROPE-Synopsis-How-Airport-Capacity-Impacts-Air-Fares_Web-Version.pdf</a> </p></li></ul>",
+        "kind": "section",
+        "heading": "참고 문헌"
+      }
+    ]
+  },
+  "seminarevent/2026-summer-seminar": {
+    "title": "2026 summer seminar",
+    "source_url": "https://sites.google.com/view/scmda/seminarevent/2026-summer-seminar",
+    "blocks": [
+      {
+        "html": "<p>2026. July and August </p>",
+        "kind": "section",
+        "heading": "2026. July and August"
+      },
+      {
+        "html": "<img src=\"{{ASSET}}seminarevent-2026-summer-seminar-2-1.webp\" alt=\"VCSC Lab 연구실 연구 주제 안내 포스터\" loading=\"lazy\" decoding=\"async\">",
+        "kind": "section",
+        "heading": ""
+      }
+    ]
+  }
+}

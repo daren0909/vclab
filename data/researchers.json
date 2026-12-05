@@ -1,0 +1,445 @@
+{
+  "donghyun-choi": {
+    "name": "Donghyun Choi",
+    "role": "pi",
+    "source_url": "https://sites.google.com/view/scmda/people/professor",
+    "aliases": [
+      "최동현",
+      "Donghyun Choi"
+    ],
+    "orcid": "0000-0003-1976-6754",
+    "openalex": "A5060400896",
+    "identity_evidence": [
+      "https://orcid.org/0000-0003-1976-6754",
+      "https://openalex.org/A5060400896"
+    ]
+  },
+  "person-01": {
+    "name": "Dahyun Park",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [
+      "박다현",
+      "Dahyun Park"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-02": {
+    "name": "Sewook Jung",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [
+      "정세욱",
+      "Sewook Jung"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-03": {
+    "name": "Inho Kim",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-04": {
+    "name": "Doyeon Kwon",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-05": {
+    "name": "Jaehyu Jung",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [
+      "정재휴",
+      "Jaehyu Jung"
+    ],
+    "orcid": null,
+    "openalex": "A5164402399",
+    "identity_evidence": [
+      "https://openalex.org/A5164402399",
+      "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263082",
+      "https://sites.google.com/view/scmda/people/researcher"
+    ]
+  },
+  "person-06": {
+    "name": "Gyubin Kim",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-07": {
+    "name": "Buyanbeleg Mendsaikhan",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-08": {
+    "name": "Phan Thuy Linh",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-09": {
+    "name": "Huiting Liu",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-10": {
+    "name": "June Zhuo",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-11": {
+    "name": "Kyoungran Bae",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-12": {
+    "name": "Xueting Feng",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-13": {
+    "name": "Jaewon Heo",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [
+      "허재원",
+      "Jaewon Heo",
+      "Heo Jaewon"
+    ],
+    "orcid": null,
+    "openalex": "A5137794880",
+    "identity_evidence": [
+      "https://openalex.org/A5137794880",
+      "https://doi.org/10.32956/kopoms.2026.37.3.409",
+      "https://sites.google.com/view/scmda/people/researcher"
+    ]
+  },
+  "person-14": {
+    "name": "Jinseo Hong",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-15": {
+    "name": "Taekyum Lee",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-16": {
+    "name": "Sia Yun",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-17": {
+    "name": "Yuyeon Choi",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-18": {
+    "name": "Ye-Eun Hwang",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [
+      "황예은",
+      "Ye-Eun Hwang"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-19": {
+    "name": "Hamin Jeon",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-20": {
+    "name": "Seungchan Kim",
+    "role": "current",
+    "source_url": "https://sites.google.com/view/scmda/people/researcher",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-21": {
+    "name": "Wonsik Lee",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [
+      "이원식",
+      "Wonsik Lee"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-22": {
+    "name": "Hyeonho Kim",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [
+      "김현호",
+      "Hyeonho Kim"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-23": {
+    "name": "Frederike",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-24": {
+    "name": "Junghyu Choi",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-25": {
+    "name": "Duyoung Jung",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-26": {
+    "name": "Myeongsik Seo",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [
+      "서명식",
+      "Myeongsik Seo"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-27": {
+    "name": "Minseok Kim",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [
+      "김민석",
+      "Minseok Kim"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-28": {
+    "name": "Jiwoo Shin",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [
+      "신지우",
+      "Jiwoo Shin"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-29": {
+    "name": "윤보영",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-30": {
+    "name": "유지원",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-31": {
+    "name": "김준희",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [
+      "Junhee Kim"
+    ],
+    "orcid": null,
+    "openalex": "A5164439849",
+    "identity_evidence": [
+      "https://openalex.org/A5164439849",
+      "https://kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003263082",
+      "https://sites.google.com/view/scmda/people/alumni"
+    ]
+  },
+  "person-32": {
+    "name": "왕기",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-33": {
+    "name": "전한슬",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-34": {
+    "name": "권오현",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-35": {
+    "name": "안호철",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-36": {
+    "name": "이수림",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-37": {
+    "name": "오동령",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-38": {
+    "name": "문가람",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-39": {
+    "name": "김나현",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-40": {
+    "name": "Jingyu Eo",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [
+      "어진규",
+      "Jinkyu Eo",
+      "Jingyu Eo"
+    ],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-41": {
+    "name": "Arynova Zhanylai Bakytovna",
+    "role": "alumni",
+    "source_url": "https://sites.google.com/view/scmda/people/alumni",
+    "aliases": [],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  },
+  "person-42": {
+    "name": "Yoonho Choi",
+    "role": "current",
+    "source_url": null,
+    "source_note": "사용자가 제공한 한글·영문 이름과 과정",
+    "aliases": ["최윤호"],
+    "orcid": null,
+    "openalex": null,
+    "identity_evidence": []
+  }
+}

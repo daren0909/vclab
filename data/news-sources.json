@@ -1,0 +1,22 @@
+[
+  {
+    "id": "molit",
+    "name": "국토교통부",
+    "enabled": false,
+    "feed": "https://www.molit.go.kr/dev/board/board_rss.jsp?rss_id=NEWS",
+    "documentation": "https://www.molit.go.kr/USR/p_etc_rsssvc/m_123/ers.jsp",
+    "hosts": ["www.molit.go.kr", "molit.go.kr"],
+    "lab_terms": ["최동현", "VCSC Lab"],
+    "topic_terms": ["항공화물", "공급망", "스마트물류", "물류 네트워크"]
+  },
+  {
+    "id": "govuk-freight",
+    "name": "GOV.UK",
+    "enabled": true,
+    "feed": "https://www.gov.uk/search/news-and-communications.atom?keywords=freight",
+    "documentation": "https://www.gov.uk/search/news-and-communications?keywords=freight",
+    "hosts": ["www.gov.uk"],
+    "lab_terms": ["Value Creation in Supply Chain Lab", "VCSC Lab", "Donghyun Choi"],
+    "topic_terms": ["freight", "supply chain", "air cargo", "maritime logistics", "port logistics", "logistics", "shipping emissions"]
+  }
+]
